@@ -23,6 +23,10 @@
                     <x-nav-link :href="route('announcements.index')" :active="request()->routeIs('announcements.*')">
                         {{ __('Notice Board') }}
                     </x-nav-link>
+                    <x-nav-link :href="route('documents.index')" :active="request()->routeIs('documents.*')">
+    {{ __('Documents') }}
+</x-nav-link>
+
                 </div>
             </div>
 
